@@ -4,7 +4,7 @@ class Program
 {
     static void Main()
     {
-        var menu = new CoffeeShopMenu(250m, 400m);
+        var menu = new CoffeeShopMenu(280m, 420m);
         var system = new CoffeeShopSystem(menu, new PaymentProcessor());
 
         Console.WriteLine("--- Order 1: Coffee + Sandwich ---");
